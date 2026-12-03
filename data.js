@@ -75,19 +75,19 @@ const MENU = [
     name: "Peynir Tabağı",
     desc: "",
     price: "200 ₺",
-    image: ""
+    image: "peynir-tabagi.png"
   },
         {
     name: "Zeytin Tabağı",
     desc: "",
     price: "150 ₺",
-    image: ""
+    image: "zeytin.png"
   },
         {
     name: "Bal,Kaymak",
     desc: "",
     price: "200 ₺",
-    image: ""
+    image: "balkaymak.png"
   },
       
         {
@@ -162,7 +162,7 @@ const MENU = [
     name: "Paçanga Böreği",
     desc: "",
     price: "400 ₺",
-    image: ""
+    image: "pacanga.png"
   }
 
     ]
@@ -210,8 +210,8 @@ const MENU = [
       { name: "Demi Glace Bonfile", desc: "200 gr Bonfile,patates,özel soslu karnabahar,demi glace sos,brokol,köz biber,domates", price: "750 ₺", image: "demi.png" },
       { name: "Cafe De Paris Bonfile", desc: "500 gr Bonfile,Patates,özel soslu karnabahar,brokoli,köz biber,domates,cafe de paris sosu ", price: "1600 ₺", image: "cafede.png" },
       { name: "Mantar Soslu Bonfile", desc: "250 gr Bonfile,Patates,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "800 ₺", image: "kremali-steak.png" },
-         { name: "Saç Kavurna", desc: "2 Kişilik 350 gr Et, soğan,biber,domates,sarımsak sos", price: "900 ₺", image: "" },
-                { name: "Beef Stranagof", desc: "180 gr biftek, kabak,kornişon turşu,havuç,biberler,demi glace sos", price: "650 ₺", image: "" },
+         { name: "Saç Kavurna", desc: "2 Kişilik 350 gr Et, soğan,biber,domates,sarımsak sos", price: "900 ₺", image: "sac-kavurma.png" },
+                { name: "Beef Stranagof", desc: "180 gr biftek, kabak,kornişon turşu,havuç,biberler,demi glace sos", price: "650 ₺", image: "straganof.png" },
       { name: "Eastwhite Bonfile", desc: "250 gr Bonfile,Patates,Eastwhite özel sos,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "900 ₺", image: "eastwhite-bonfile.png" }
 
     ]
@@ -230,7 +230,7 @@ const MENU = [
       { name: "Barbekü Soslu Tavuk", desc: "200gr Tavuk,Kapya Biber,Yeşil Biber,Barbekü", price: "450 ₺", image: "barbeku-tavuk.png" },
       { name: "Tavuk Kanat", desc: "6 Adet Kanat,Salata,Köz Biber,Köz Domates", price: "450 ₺", image: "kanat.png",},
       { name: "Kaşarlı Tavuk Sote", desc: "Tavuk,Soğan,Biberler,Sos", price: "500 ₺", image: "kasarli-tavuk.png" },
-        { name: "Tavuk Sote", desc: "Tavuk,Soğan,Biberler,Sos", price: "450 ₺", image: "" },
+        { name: "Tavuk Sote", desc: "Tavuk,Soğan,Biberler,Sos", price: "450 ₺", image: "tavuk-sote.png" },
       { name: "Meksika Soslu Tavuk", desc: "Tavuk,Biberler,Jalepeno Biber,Meksika Sos", price: "450 ₺", image: "meksika-tavuk.png" },
       { name: "Soya Soslu Tavuk", desc: "Tavuk,Biberler,Soya Sosu", price: "450 ₺", image: "soya-soslu-tavuk.png" },
       { name: "Çin Usülü Tavuk", desc: "Tavuk,Biberler,Soya Sosu,Susam", price: "450 ₺", image: "cin-tavuk.png" }
@@ -354,9 +354,9 @@ const MENU = [
       heroImage:"meze.png",
     items: [
       { name: "Atom", desc: "", price: "200 ₺", image: "atom.png" },
-       { name: "Haydari", desc: "", price: "200 ₺", image: "" },
-        { name: "Köpoğlu", desc: "", price: "200 ₺", image: "" },
-       { name: "Söğüş Tabağı", desc: "", price: "250 ₺", image: "" },
+       { name: "Haydari", desc: "", price: "200 ₺", image: "haydari.png" },
+        { name: "Köpoğlu", desc: "", price: "200 ₺", image: "kopoglu.png" },
+       { name: "Söğüş Tabağı", desc: "", price: "250 ₺", image: "sogus.png" },
 
       { name: "Babaganuş", desc: "", price: "250 ₺", image: "sogurme.png" },
       { name: "Havuç Tarator", desc: "", price: "200 ₺", image: "havuc-tarator.png" },
@@ -478,51 +478,51 @@ const MENU = [
       name: "Efe Gold 35 cl",
       desc: "Premium Türk rakısı",
       price: "1700 ₺",
-      image: "efe-raki.png"
+      image: "efe-gold.png"
     },
      {
       name: "Efe Gold 50 cl",
       desc: "Premium Türk rakısı",
       price: "2100 ₺",
-      image: "efe-raki.png"
+      image: "efe-gold.png"
     },
      {
       name: "Efe Gold 70 cl",
       desc: "Premium Türk rakısı",
       price: "2600 ₺",
-      image: "efe-raki.png"
+      image: "efe-gold.png"
     },
      {
       name: "Efe Gold 100 cl",
       desc: "Premium Türk rakısı",
       price: "3200 ₺",
-      image: "efe-raki.png"
+      image: "efe-gold.png"
     },
      {
       name: "Sarı Zeybek 35 cl",
       desc: "Premium Türk rakısı",
       price: "2100 ₺",
-      image: "Sari-raki.png"
+      image: "sari.png"
     },
       {
       name: "Sarı Zeybek 50 cl",
       desc: "Premium Türk rakısı",
       price: "2300 ₺",
-      image: "Sari-raki.png"
+      image: "sari.png"
     }
      ,
       {
       name: "Sarı Zeybek 70 cl",
       desc: "Premium Türk rakısı",
       price: "2900 ₺",
-      image: "Sari-raki.png"
+      image: "sari.png"
     }
      ,
       {
       name: "Sarı Zeybek 100 cl",
       desc: "Premium Türk rakısı",
       price: "3500 ₺",
-      image: "Sari-raki.png"
+      image: "sari.png"
     }
      ,
        {
@@ -640,7 +640,7 @@ const MENU = [
       name: "Dimple Golden 70 cl",
       desc: "",
       price: "2500 ₺",
-      image: "black-label.png"
+      image: "dimple.png"
     },
     {
       name: "Jack Daniel's",
