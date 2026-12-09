@@ -285,7 +285,7 @@ const MENU = [
       { name: "Easwhite Burger", desc: "300 gr köfte (çift), 2 dilim cheddar,marul, domates,kornişon turşu, karamelize, soğan, burger sos.Patates kızartması ile servis edilir. ", price: "800 ₺", image: "Mushroom.png", tag: "Şefin Önerisi" },
       { name: "Chicken Burger", desc: "Tavuk, marul, domates, kornişon turşu, burger sos.Patates kızartması ile servis edilir.", price: "450 ₺", image: "chicken-burger.png" },
       { name: "Polo Burger", desc: "150 gr Köfte,Marul,Domates,Turşu,Cheddar,Sos,Mor Soğan, Patates kızartması ile servis edilir.", price: "450 ₺", image: "polo-burger.png" },
-      { name: "Double Burger", desc: "300 gr Köfte ,Marul,Domates,Turşu,Cheddar Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "duble-burger.png" }
+      { name: "Double Burger", desc: "300 gr Köfte ,Marul,Domates,Turşu,Cheddar Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "duble-burger.png" },
         { name: "Demi Glace Burger", desc: "150 gr Köfte ,Marul,Domates,Turşu,Demi Glace Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "demiglace-burger.png" }
     ]
   },
