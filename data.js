@@ -45,7 +45,7 @@ const MENU = [
   ingredients: [
     "Reçeller",
     "Tahin-pekmez",
-    "Bal-kaymak",
+    "Süzne Bal-Kaymak",
     "Otlu peynir",
    "Taze Kaşar",
          "Özel Biber ve Mantar Dolgulu Peynir",
@@ -74,7 +74,7 @@ const MENU = [
   {
     name: "Peynir Tabağı",
     desc: "",
-    price: "200 ₺",
+    price: "250 ₺",
     image: "peynir-tabagi.png"
   },
         {
@@ -112,6 +112,12 @@ const MENU = [
     name: "Sade Omlet",
     desc: "Taze yumurta ile",
     price: "180 ₺",
+    image: "omlet.png"
+  },
+       {
+    name: "Kaşarlı Omlet",
+    desc: "Taze yumurta ile",
+    price: "200 ₺",
     image: "omlet.png"
   },
   {
@@ -176,15 +182,16 @@ const MENU = [
     heroImage:"baslangic.png",
     items: [
       { name: "Izgara Mantar 6 Adet", desc: "", price: "400 ₺", image: "izgaramantar.png" },
-      { name: "Kaşarlı Güveçte Mantar 6 Adet", desc: "", price: "450 ₺", image: "kasarli-mantar.jpg" },
+      { name: "Izgara Kaşarlı Mantar 6 Adet", desc: "", price: "450 ₺", image: "kasarli-mantar.jpg" },
       { name: "Parmak Patates", desc: "", price: "250 ₺", image: "parmak-patates.png" },
-             { name: "Arnavut Ciğeri", desc: "", price: "400 ₺", image: "arnavut-cigeri.png" },
+             { name: "Arnavut Ciğeri", desc: "", price: "450 ₺", image: "arnavut-cigeri.png" },
       { name: "Elma Dilim Patates", desc: "", price: "300 ₺", image: "elma-dilim.png" },
-      { name: "Pastırmalı Paçanga Böreği", desc: "", price: "500 ₺", image: "pacanga.png" },
+      { name: "Paçanga Böreği", desc: "", price: "400 ₺", image: "pacanga.png" },
       { name: "Sigara Böreği", desc: "", price: "300 ₺", image: "sigara.png" },
-      { name: "Yaprak Ciğer", desc: "", price: "350 ₺", image: "ciger.png" },
+      { name: "Yaprak Ciğer", desc: "", price: "400 ₺", image: "ciger.png" },
       { name: "Tereyağlı Karides", desc: "", price: "", image: "karides.png" },
       { name: "Kalamar", desc: "", price: "", image: "kalamar.png" },
+             { name: "Eastwhite Sıcak Tabağı", desc: "Patates Kızartması,Paçanga Böreği,Sigara Böreği,Nugget,Soğan Halkası", price: "600 ₺", image: "eastwhite-sicak.png" },
     
     ]
   },
@@ -202,8 +209,7 @@ const MENU = [
       { name: "R-Bay ", desc: "200 gr antrikot ve garnitürler ile servis edilir.", price: "650 ₺", image: "ribeye.png", tag: "Şefin Önerisi",},
       { name: "New York Steak", desc: "200 gr Kontrfile ve garnitürler ile servis edilir.", price: "750 ₺", image: "newyorksteak.png" },
       { name: "Madalyon", desc: "200 gr bonfile ve garnitürler ile servis edilir.", price: "750 ₺", image: "madalyon.jpg" },
-      { name: "Kuzu Pirzola", desc: "200 gr pirzola ve garnitürler ile servis edilir.", price: "750 ₺", image: "Kuzupirzola.webp" },
-      { name: "Dana Pirzola", desc: "200 gr pirzola ve garnitürler ile servis edilir.", price: "750 ₺", image: "Danapirzola.png" },
+      { name: "Kuzu Pirzola", desc: "200 gr pirzola ve garnitürler ile servis edilir.", price: "700 ₺", image: "Kuzupirzola.webp" },
       { name: "Tomahawk Steak (2 Kişilik)", desc: "800 gr garnitürler ile servis edilebilir", price: "1800 ₺", image: "Tomahawk.jpg", tag: "2 Kişilik" },
       { name: "Kasap Köfte", desc: "250 gr köfte ve garnitürler ile servis edilir.", price: "650 ₺", image: "kasap-kofte.png" },
       { name: "Kaşarlı Kasap Köfte", desc: "250 gr kaşarlı köfte ve garnitürler ile servis edilir.", price: "700 ₺", image: "kasar-kofte.png" },
@@ -211,6 +217,7 @@ const MENU = [
       { name: "Cafe De Paris Bonfile", desc: "500 gr Bonfile,Patates,özel soslu karnabahar,brokoli,köz biber,domates,cafe de paris sosu ", price: "1600 ₺", image: "cafede.png" },
       { name: "Mantar Soslu Bonfile", desc: "250 gr Bonfile,Patates,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "800 ₺", image: "kremali-steak.png" },
          { name: "Saç Kavurna", desc: "2 Kişilik 350 gr Et, soğan,biber,domates,sarımsak sos", price: "900 ₺", image: "sac-kavurma.png" },
+         { name: "Adana Kebap", desc: "180 gr et ,köz biber,köz domates,limonlu soslu soğan", price: "360 ₺", image: "adana.png" },
                 { name: "Beef Stranagof", desc: "180 gr biftek, kabak,kornişon turşu,havuç,biberler,demi glace sos", price: "650 ₺", image: "straganof.png" },
       { name: "Eastwhite Bonfile", desc: "250 gr Bonfile,Patates,Eastwhite özel sos,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "900 ₺", image: "eastwhite-bonfile.png" }
 
@@ -228,7 +235,7 @@ const MENU = [
       { name: "Köri Soslu Tavuk", desc: "200gr Tavuk,Yeşil ve Kapya Biber,Mantar", price: "450 ₺", image: "kori-tavuk.png" },
       { name: "Kremalı Mantarlı Tavuk", desc: "200gr Tavuk,Mantar,Krema", price: "450 ₺", image: "krema-tavuk.png" },
       { name: "Barbekü Soslu Tavuk", desc: "200gr Tavuk,Kapya Biber,Yeşil Biber,Barbekü", price: "450 ₺", image: "barbeku-tavuk.png" },
-      { name: "Tavuk Kanat", desc: "6 Adet Kanat,Salata,Köz Biber,Köz Domates", price: "450 ₺", image: "kanat.png",},
+      { name: "Tavuk Kanat", desc: "6 Adet Kanat,Salata,Köz Biber,Köz Domates", price: "350 ₺", image: "kanat.png",},
       { name: "Kaşarlı Tavuk Sote", desc: "Tavuk,Soğan,Biberler,Sos", price: "500 ₺", image: "kasarli-tavuk.png" },
         { name: "Tavuk Sote", desc: "Tavuk,Soğan,Biberler,Sos", price: "450 ₺", image: "tavuk-sote.png" },
       { name: "Meksika Soslu Tavuk", desc: "Tavuk,Biberler,Jalepeno Biber,Meksika Sos", price: "450 ₺", image: "meksika-tavuk.png" },
@@ -277,8 +284,9 @@ const MENU = [
       { name: "Cheeseburger", desc: "150 gr köfte, cheddar marul, Domates, kornişon turşu, burger sos.Patates kızartması ile servis edilir.", price: "550 ₺", image: "chesse.png" },
       { name: "Easwhite Burger", desc: "300 gr köfte (çift), 2 dilim cheddar,marul, domates,kornişon turşu, karamelize, soğan, burger sos.Patates kızartması ile servis edilir. ", price: "800 ₺", image: "Mushroom.png", tag: "Şefin Önerisi" },
       { name: "Chicken Burger", desc: "Tavuk, marul, domates, kornişon turşu, burger sos.Patates kızartması ile servis edilir.", price: "450 ₺", image: "chicken-burger.png" },
-      { name: "Polo Burger", desc: "150 gr Köfte,Marul,Domates,Turşu,Cheddar,Sos,Mor Soğan", price: "450 ₺", image: "polo-burger.png" },
-      { name: "Double Burger", desc: "300 gr Köfte ,Marul,Domates,Turşu,Cheddar Sos", price: "650 ₺", image: "duble-burger.png" }
+      { name: "Polo Burger", desc: "150 gr Köfte,Marul,Domates,Turşu,Cheddar,Sos,Mor Soğan, Patates kızartması ile servis edilir.", price: "450 ₺", image: "polo-burger.png" },
+      { name: "Double Burger", desc: "300 gr Köfte ,Marul,Domates,Turşu,Cheddar Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "duble-burger.png" }
+        { name: "Demi Glace Burger", desc: "150 gr Köfte ,Marul,Domates,Turşu,Demi Glace Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "demiglace-burger.png" }
     ]
   },
   {
@@ -343,6 +351,7 @@ const MENU = [
       { name: "Ton Balıklı Salata", desc: "Yeşillik,Domates,Salatalık,Kornişon,Soğan,Ton Balığı", price: "450 ₺", image: "ton-balikli.png" },
       { name: "Sezar Salata", desc: "Marul,Tavuk,Ekmek,Domates,Sezar Sos,Zeytin", price: "450 ₺", image: "sezar.png" },
       { name: "Biftek Salata", desc: "Marul,Biftek,Domates,Salatalık,Soğan,Zeytinyağı,Limon", price: "550 ₺", image: "bonfile-salata.png" },
+          { name: "Akdeniz Salata", desc: "Mevsim Yeşillikleri,Zeytin,Ezine Peynir,Mor Soğan,Havuç", price: "350 ₺", image: "akdeniz-salata.png" },
     ]
   },
   {
@@ -357,21 +366,21 @@ const MENU = [
        { name: "Haydari", desc: "", price: "200 ₺", image: "haydari.png" },
         { name: "Köpoğlu", desc: "", price: "200 ₺", image: "kopoglu.png" },
        { name: "Söğüş Tabağı", desc: "", price: "250 ₺", image: "sogus.png" },
-
-      { name: "Babaganuş", desc: "", price: "250 ₺", image: "sogurme.png" },
+ { name: "Muhammara", desc: "", price: "200 ₺", image: "muhammara.png" },
+      { name: "Babaganuş", desc: "", price: "200 ₺", image: "sogurme.png" },
       { name: "Havuç Tarator", desc: "", price: "200 ₺", image: "havuc-tarator.png" },
       { name: "Köz Patlıcanlı Yoğurt ", desc: "", price: "200 ₺", image: "koz-patlicanli.png" },
-      { name: "Ton Balığı", desc: "", price: "250 ₺", image: "ton-baligi.png" },
+      { name: "Ton Balıklı Meze", desc: "", price: "250 ₺", image: "ton-baligi.png" },
       { name: "Barbunya Pilaki", desc: "", price: "200 ₺", image: "barbunya.png" },
       { name: "Humus", desc: "", price: "200 ₺", image: "humus2.png" },
       { name: "Semiz Otu", desc: "", price: "200 ₺", image: "semizotu.png" },
-      { name: "Rus Salatası", desc: "", price: "250 ₺", image: "rus-salatasi.png" },
+      { name: "Rus Salatası", desc: "", price: "200 ₺", image: "rus-salatasi.png" },
       { name: "Şakşuka", desc: "", price: "200 ₺", image: "saksuka.png" },
-      { name: "Girit Ezmesi", desc: "", price: "250 ₺", image: "girit.png" },
+      { name: "Eastwhite Soslu Karnabahar ve Brokoli", desc: "", price: "300 ₺", image: "girit.png" },
       { name: "Kuru Cacık", desc: "", price: "200 ₺", image: "kuru-cacik.png" },
       { name: "Salatalık Turşusu", desc: "", price: "200 ₺", image: "tursu.png" },
       { name: "Süzme Yoğurt", desc: "", price: "150 ₺", image: "yogurt.png" },
-      { name: "Porsiyon Peynir", desc: "", price: "200 ₺", image: "peynir-tabagi.png" }
+      { name: "Porsiyon Peynir", desc: "", price: "250 ₺", image: "peynir-tabagi.png" }
    
 
     ]
