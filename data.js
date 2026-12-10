@@ -213,13 +213,13 @@ const MENU = [
       { name: "Tomahawk Steak (2 Kişilik)", desc: "800 gr garnitürler ile servis edilebilir", price: "1800 ₺", image: "Tomahawk.jpg", tag: "2 Kişilik" },
       { name: "Kasap Köfte", desc: "250 gr köfte ve garnitürler ile servis edilir.", price: "650 ₺", image: "kasap-kofte.png" },
       { name: "Kaşarlı Kasap Köfte", desc: "250 gr kaşarlı köfte ve garnitürler ile servis edilir.", price: "700 ₺", image: "kasar-kofte.png" },
-      { name: "Demi Glace Bonfile", desc: "200 gr Bonfile,patates,özel soslu karnabahar,demi glace sos,brokol,köz biber,domates", price: "750 ₺", image: "demi.png" },
+      { name: "Demi Glace Bonfile", desc: "200 gr Bonfile,patates,özel soslu karnabahar,demi glace sos,brokol,köz biber,domates", price: "650 ₺", image: "demi.png" },
       { name: "Cafe De Paris Bonfile", desc: "500 gr Bonfile,Patates,özel soslu karnabahar,brokoli,köz biber,domates,cafe de paris sosu ", price: "1600 ₺", image: "cafede.png" },
       { name: "Mantar Soslu Bonfile", desc: "250 gr Bonfile,Patates,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "800 ₺", image: "kremali-steak.png" },
-         { name: "Saç Kavurna", desc: "2 Kişilik 350 gr Et, soğan,biber,domates,sarımsak sos", price: "900 ₺", image: "sac-kavurma.png" },
+         { name: "Saç Kavurna", desc: "2 Kişilik 350 gr Et, soğan,biber,domates,sarımsak sos,Pilav", price: "900 ₺", image: "sac-kavurma.png" },
          { name: "Adana Kebap", desc: "180 gr et ,köz biber,köz domates,limonlu soslu soğan", price: "360 ₺", image: "adana.png" },
                 { name: "Beef Stranagof", desc: "180 gr biftek, kabak,kornişon turşu,havuç,biberler,demi glace sos", price: "650 ₺", image: "straganof.png" },
-      { name: "Eastwhite Bonfile", desc: "250 gr Bonfile,Patates,Eastwhite özel sos,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "900 ₺", image: "eastwhite-bonfile.png" }
+      { name: "Eastwhite Bonfile", desc: "250 gr Bonfile,Patates,Eastwhite özel sos (Demi glace sos,hardal,bal) ,özel soslu karnabahar ve brokoli,köz biber, domates,mantar", price: "900 ₺", image: "eastwhite-bonfile.png" }
 
     ]
   },
@@ -289,7 +289,7 @@ const MENU = [
         { name: "Demi Glace Burger", desc: "150 gr Köfte ,Marul,Domates,Turşu,Demi Glace Sos, Patates kızartması ile servis edilir.", price: "650 ₺", image: "demiglace-burger.png" }
     ]
   },
-  {
+ /* {
     id: "pizzalar",
     title: "Pizzalar",
     subtitle: "",
@@ -303,7 +303,7 @@ const MENU = [
       { name: "Prosciutto e Funghi", desc: "Domates sosu, mozzarella, prosciutto cotto (sucuk), mantar", price: "500 ₺", image: "Prosciutto.png" },
       { name: "Easwhite Pizza", desc: "Domates Sos, Mozzarella, mantar, biber, mısır, zeytin, sucuk", price: "600 ₺", image: "karisik.png" }
     ]
-  },
+  },*/
   {
     id: "makarnalar",
     title: "Makarnalar",
@@ -321,7 +321,7 @@ const MENU = [
       { name: "Classic Penne Makarna", desc: "Penne,Spagetti Çeşitleri", price: "350 ₺", image: "classic-penne.png" }
     ]
   },
-    {
+   /* {
     id: "gozleme",
     title: "Gözlemeler",
     subtitle: "",
@@ -335,7 +335,7 @@ const MENU = [
       { name: "Kaşarlı Gözleme", desc: "", price: "300 ₺", image: "gozleme-kasarli.png" },
       { name: "Mantarlı Gözleme", desc: "", price: "300 ₺", image: "gozleme-mantarli.png" }
     ]
-  },
+  },*/
   {
     id: "salatalar",
     title: "Salatalar",
@@ -376,7 +376,7 @@ const MENU = [
       { name: "Semiz Otu", desc: "", price: "200 ₺", image: "semizotu.png" },
       { name: "Rus Salatası", desc: "", price: "200 ₺", image: "rus-salatasi.png" },
       { name: "Şakşuka", desc: "", price: "200 ₺", image: "saksuka.png" },
-      { name: "Eastwhite Soslu Karnabahar ve Brokoli", desc: "", price: "300 ₺", image: "girit.png" },
+      { name: "Eastwhite Soslu Karnabahar ve Brokoli", desc: "", price: "300 ₺", image: "brokoli-karnabahar.png" },
       { name: "Kuru Cacık", desc: "", price: "200 ₺", image: "kuru-cacik.png" },
       { name: "Salatalık Turşusu", desc: "", price: "200 ₺", image: "tursu.png" },
       { name: "Süzme Yoğurt", desc: "", price: "150 ₺", image: "yogurt.png" },
